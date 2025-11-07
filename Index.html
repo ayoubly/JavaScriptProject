@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <!-- Informations sur la page (non visibles à l'écran) -->
+    <meta charset="UTF-8"> <!-- Encodage des caractères (accents, etc.) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Adaptation mobile -->
+    <meta name="description" content="Description de la page pour les moteurs de recherche">
+    <title>Gestion des étudiants</title> <!-- Ce titre apparaît dans l'onglet du navigateur -->
+    <!-- Lien vers ton fichier CSS -->
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.css">
+    <link rel="stylesheet" href="CSS/CustomCss.css">
+
+  </head>
+
+  <body>
+    <!-- Contenu visible à l’écran -->
+    <div class="container">
+        <div id="app">
+         <div
+            class="table-responsive"
+         >
+            <table
+                class="table table-primary"
+            >
+                <thead>
+                    <tr>
+                        <th scope="col">#Id </th>
+                        <th scope="col">Nom </th>
+                        <th scope="col">Age</th>
+                        <th scope="col">Note</th>
+                    </tr>
+                </thead>
+                <tbody class="liste-etudiants">
+                    
+                </tbody>
+            </table>
+         </div>
+         
+        </div>
+
+    </div>
+    <!-- Ton script JavaScript -->
+    <script src="Js/script.js" defer></script>
+  </body>
+</html>
